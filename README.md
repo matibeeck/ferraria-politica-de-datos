@@ -1,6 +1,6 @@
 # privacidad.ferraria.net
 
-Sitio estático que sirve las páginas legales públicas de FerrarIA: la política de tratamiento de datos personales del canal de atención por WhatsApp, las condiciones del servicio y el procedimiento de eliminación de datos.
+Sitio estático que sirve las páginas legales públicas de FerrarIA: la política de tratamiento de datos personales de los canales de atención por WhatsApp, Instagram y Facebook Messenger, las condiciones del servicio y el procedimiento de eliminación de datos.
 
 No usa framework. Es HTML con CSS plano, más un script de build en Node que inyecta datos de Supabase.
 
